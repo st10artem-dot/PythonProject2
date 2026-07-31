@@ -1,0 +1,15 @@
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+config/api_config.json
+
+output/
+
+.venv.rar
+
